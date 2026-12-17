@@ -1,3 +1,25 @@
+1.)
 Google.com  2607:f8b0:4004:c08::71
 GitHub.com 140.82.114.4
 Wikipedia.com 2620:0:860:ed1a::1
+
+2.)
+Step 1, the name:
+I type wikipedia.org into my browser.
+
+Step 2, the DNS lookup:
+The browser uses DNS to look up the IP address
+associated with wikipedia.org.
+
+Step 3, the IP address:
+DNS returns the IP address 2620:0:860:ed1a::1.
+The browser uses this address to locate the server.
+
+Step 4, the port:
+The browser connects to the server using port 443
+because the website uses HTTPS.
+
+Step 5, the program:
+The browser sends an HTTPS request to the web server.
+The server processes the request and sends a response.
+The browser uses the response to display the webpage.
