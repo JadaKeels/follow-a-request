@@ -23,3 +23,46 @@ Step 5, the program:
 The browser sends an HTTPS request to the web server.
 The server processes the request and sends a response.
 The browser uses the response to display the webpage.
+
+3.)
+URL 1:
+http://localhost:8080/games/7
+Protocol: http
+Host: localhost
+Port: 8080
+Path: /games/7
+Query string: none
+
+URL 2:
+https://store.example.com/games
+Protocol: https
+Host: store.example.com
+Port: 443
+Path: /games
+Query string: none
+
+URL 3:
+http://localhost:3000/games?genre=Action
+Protocol: http
+Host: localhost
+Port: 3000
+Path: /games
+Query string: genre=Action
+
+URL 4:
+https://api.example.com:8443/games?maxPrice=20&multiplayer=true
+Protocol: https
+Host: api.example.com
+Port: 8443
+Path: /games
+Query string: maxPrice=20&multiplayer=true
+
+URL 5:
+http://10.0.0.15:8080/studios/3/games
+Protocol: http
+Host: 10.0.0.15
+Port: 8080
+Path: /studios/3/games
+Query string: none
+
+
